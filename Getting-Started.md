@@ -1,0 +1,8 @@
+Prefer a video to reading? Check out our video tutorial [here](https://youtu.be/QQtukwF6BOc).
+
+You are now ready to build your new PWA! Let's go through the steps:
+
+- First need to git clone the starter https://github.com/pwa-builder/pwa-starter `git clone https://github.com/pwa-builder/pwa-starter.git`. This will clone a copy of the starter to your computer for you to start building with.
+- Next, run `npm install` and `npm run dev` to get started developing! This will start TypeScript and a live-reload enabled dev server so that your changes automatically show up in the browser, ensuring a quick developer experience.
+
+At this point you are now ready to get familiar with the codebase. If you look in [src/script](https://github.com/pwa-builder/pwa-starter/tree/master/src/script) you will see a `pages` and a `components` folder. The pages folder holds each page in our app and our components folder holds components that we are using across multiple places in the app. Our “root page” in this case is the [app-index.ts](https://github.com/pwa-builder/pwa-starter/blob/master/src/script/pages/app-index.ts) file. This page acts as the entry point for the app and includes our [router](https://vaadin.github.io/vaadin-router/vaadin-router/demo/#vaadin-router-getting-started-demos) configuration, which handles all the navigation in our app. We will go into more detail about the router [here]().
