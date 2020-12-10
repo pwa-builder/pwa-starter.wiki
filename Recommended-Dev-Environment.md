@@ -1,3 +1,6 @@
+You will need the following tools installed on your computer.
+- [Node.js (with NPM)](https://nodejs.org/en/)
+
 We recommend the following tools for your dev setup:
 
 * Editor: [VSCode](https://code.visualstudio.com/)
