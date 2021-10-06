@@ -8,23 +8,23 @@ This is one of the areas web development really shines, setting up our developme
 
 Ever built an app or even wrote code without installing ANTYHING? We are going to do just that today using [Github Codespaces](https://github.com/features/codespaces)! The first thing you will need is a Github account, which you can create at [GitHub](https://github.com/) . Once you have a Github account you can then visit the code repository for the PWABuilder pwa-starter, which is hosted on Github [here](https://github.com/pwa-builder/pwa-starter) . At this point, you should be looking at the code repo for the starter:
 
-![A screenshot of the Github repo page for the PWABuilder pwa-starter](/pwa-starter-overview.png)
+![A screenshot of the Github repo page for the PWABuilder pwa-starter](/assets/pwa-starter-overview.png)
 
-![A screenshot that shows the Use this template button on the pwa-starter Github repo page](/use-this-template.png)
+![A screenshot that shows the Use this template button on the pwa-starter Github repo page](/assets/use-this-template.png)
 
 Since this is a template repo, we can tap the &quot;Use this template&quot; button, which will then prompt you to create a repo on your account. Just follow the instructions and enter the name of your app and you will have your codebase to start developing on!
 
-![A screenshot that shows the screen for creating a new repository from the pwa-starter on Github](/new-repo-from-starter.png)
+![A screenshot that shows the screen for creating a new repository from the pwa-starter on Github](/assets/new-repo-from-starter.png)
 
 Just to review what happened here: We just created a Github repository for our app, complete with all the common dev tools discussed above already set up (framework, router, build system etc) and code to help get you started building your app by just tapping a few buttons on Github 😊
 
 Now just one more step before we can start writing code, lets create our developer environment. Github Codspaces enables you to create a full developer environment right within your browser. It includes the full version of Visual Studio Code with extension support and all the common runtimes you would need, including Node, which we will be using for our app. To create our Codespace, tap the green &quot;code&quot; button and then choose Codespaces. You can then tap the &quot;New Codespace&quot; button to start generating a Codespace.
 
-![A screenshot that shows the New codespace button on Github.](/codespace-button.png)
+![A screenshot that shows the New codespace button on Github.](/assets/codespace-button.png)
 
 Once it is done generating you should see VSCode running right in your browser of choice!
 
-![A screenshot of your Codespace running in the Microsoft Edge web browser](vscode-in-browser.png)
+![A screenshot of your Codespace running in the Microsoft Edge web browser](/assets/vscode-in-browser.png)
 
 You can now start coding your application just like you would with an app generated using create-react-app or the Angular CLI! For more information, check out our post [here](https://blog.pwabuilder.com/posts/building-pwas-with-web-components!/).
 
@@ -38,6 +38,6 @@ Once you have Git and Node installed, you are now ready to grab a copy of the st
 
 Now, instead of choosing the Codespaces option you can follow the direction on the local option:
 
-![A screenshot that shows the Local button on the pwa-starter Github repo](/local-button.png)
+![A screenshot that shows the Local button on the pwa-starter Github repo](/assets/local-button.png)
 
 You can now start coding your application just like you would with an app generated using create-react-app or the Angular CLI! For more information, check out our post [here](https://blog.pwabuilder.com/posts/building-pwas-with-web-components!/).
