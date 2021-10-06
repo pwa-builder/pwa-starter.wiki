@@ -1,8 +1,43 @@
 Prefer a video to reading? Check out our video tutorial [here](https://youtu.be/QQtukwF6BOc).
 
-You are now ready to build your new PWA! Let's go through the steps:
+# Getting Started
 
-- First need to git clone the starter https://github.com/pwa-builder/pwa-starter `git clone https://github.com/pwa-builder/pwa-starter.git`. This will clone a copy of the starter to your computer for you to start building with.
-- Next, run `npm install` and `npm run dev` to get started developing! This will start TypeScript and a live-reload enabled dev server so that your changes automatically show up in the browser, ensuring a quick developer experience.
+This is one of the areas web development really shines, setting up our development environment to build a PWA only requires a Web Browser and a Github Account! However, I will also show how you can get started with a local development environment too.
 
-At this point you are now ready to get familiar with the codebase. If you look in [src/script](https://github.com/pwa-builder/pwa-starter/tree/master/src/script) you will see a `pages` and a `components` folder. The pages folder holds each page in our app and our components folder holds components that we are using across multiple places in the app. Our “root page” in this case is the [app-index.ts](https://github.com/pwa-builder/pwa-starter/blob/master/src/script/pages/app-index.ts) file. This page acts as the entry point for the app and includes our [router](https://vaadin.github.io/vaadin-router/vaadin-router/demo/#vaadin-router-getting-started-demos) configuration, which handles all the navigation in our app. We will go into more detail about the router [here]().
+## Getting started in the cloud ☁️
+
+Ever built an app or even wrote code without installing ANTYHING? We are going to do just that today using [Github Codespaces](https://github.com/features/codespaces)! The first thing you will need is a Github account, which you can create at [GitHub](https://github.com/) . Once you have a Github account you can then visit the code repository for the PWABuilder pwa-starter, which is hosted on Github [here](https://github.com/pwa-builder/pwa-starter) . At this point, you should be looking at the code repo for the starter:
+
+![A screenshot of the Github repo page for the PWABuilder pwa-starter](/pwa-starter-overview.png)
+
+![A screenshot that shows the Use this template button on the pwa-starter Github repo page](/use-this-template.png)
+
+Since this is a template repo, we can tap the &quot;Use this template&quot; button, which will then prompt you to create a repo on your account. Just follow the instructions and enter the name of your app and you will have your codebase to start developing on!
+
+![A screenshot that shows the screen for creating a new repository from the pwa-starter on Github](/new-repo-from-starter.png)
+
+Just to review what happened here: We just created a Github repository for our app, complete with all the common dev tools discussed above already set up (framework, router, build system etc) and code to help get you started building your app by just tapping a few buttons on Github 😊
+
+Now just one more step before we can start writing code, lets create our developer environment. Github Codspaces enables you to create a full developer environment right within your browser. It includes the full version of Visual Studio Code with extension support and all the common runtimes you would need, including Node, which we will be using for our app. To create our Codespace, tap the green &quot;code&quot; button and then choose Codespaces. You can then tap the &quot;New Codespace&quot; button to start generating a Codespace.
+
+![A screenshot that shows the New codespace button on Github.](/codespace-button.png)
+
+Once it is done generating you should see VSCode running right in your browser of choice!
+
+![A screenshot of your Codespace running in the Microsoft Edge web browser](vscode-in-browser.png)
+
+You can now start coding your application just like you would with an app generated using create-react-app or the Angular CLI! For more information, check out our post [here](https://blog.pwabuilder.com/posts/building-pwas-with-web-components!/).
+
+## Getting started with a local dev environment
+
+You can also start building your app locally on your device instead of running your dev environment in Github Codespaces, although the setup is more involved and will take more time if you do not already have a web development setup on your device.
+
+First, you will need to install Git and a NodeJS environment on your device. Luckily, Windows makes it very easy to install and setup these tools [Set up NodeJS on native Windows | Microsoft Docs](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows).
+
+Once you have Git and Node installed, you are now ready to grab a copy of the starter! First, you will need a Github account as we did above, which you can create at [GitHub](https://github.com/) . Once you have a Github account you can then visit the code repository for the PWABuilder pwa-starter [here](https://github.com/pwa-builder/pwa-starter) .
+
+Now, instead of choosing the Codespaces option you can follow the direction on the local option:
+
+![A screenshot that shows the Local button on the pwa-starter Github repo](/local-button.png)
+
+You can now start coding your application just like you would with an app generated using create-react-app or the Angular CLI! For more information, check out our post [here](https://blog.pwabuilder.com/posts/building-pwas-with-web-components!/).
