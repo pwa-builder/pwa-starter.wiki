@@ -7,7 +7,7 @@ Welcome to the pwa-starter wiki! Here you can find everything you may need to bu
 * [What you get with the starter](https://github.com/pwa-builder/pwa-starter/wiki/What-you-get-with-the-starter-%F0%9F%8E%89)
 * [Recommended Dev Environment](https://github.com/pwa-builder/pwa-starter/wiki/Recommended-Dev-Environment)
 * [Getting Started](https://github.com/pwa-builder/pwa-starter/wiki/Getting-Started)
-* lit-element
+* lit
 * UI Components
 * Styling
 * Routing
