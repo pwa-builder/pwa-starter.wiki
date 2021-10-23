@@ -26,6 +26,10 @@ Once it is done generating you should see VSCode running right in your browser o
 
 ![A screenshot of your Codespace running in the Microsoft Edge web browser](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/vscode-in-browser.png)
 
+You can now [open the terminal in VSCode](https://code.visualstudio.com/docs/editor/integrated-terminal#:~:text=In%20Visual%20Studio%20Code%2C%20you%20can%20open%20an,the%20Ctrl%2B%60%20keyboard%20shortcut%20with%20the%20backtick%20character.) and type `npm install` to install our dependencies.
+
+At this point you should have your dependencies installed, which means we are ready to start our development server! To do this, type `npm run dev` in the terminal, this will start the dev server and open your app in your browser!
+
 You can now start coding your application just like you would with an app generated using create-react-app or the Angular CLI! For more information, check out our post [here](https://blog.pwabuilder.com/posts/building-pwas-with-web-components!/).
 
 ## Getting started with a local dev environment
@@ -40,6 +44,16 @@ Now, instead of choosing the Codespaces option you can follow the direction on t
 
 ![A screenshot that shows the Local button on the pwa-starter Github repo](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/local-button.png)
 
+You should then tap the copy button:
 
+![A screenshot that shows the copy button on the pwa-starter Github repo](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/copy-starter.png)
+
+After you have your URL copied, open your terminal (Windows Terminal comes by default in Windows 11, but Powershell or any other terminal on your operating system of choice will work) and type `git clone` followed by the URL you just copied. This will clone your copy of the pwa-starter to your device!
+
+![A screenshot that shows the git clone command](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/git-clone.png).
+
+You can then type `cd insert name of the directory created above` and then `npm install` to install our dependencies.
+
+At this point you should have your dependencies installed, which means we are ready to start our development server! To do this, type `npm run dev` in the terminal, this will start the dev server and open your app in your browser!
 
 You can now start coding your application just like you would with an app generated using create-react-app or the Angular CLI! For more information, check out our post [here](https://blog.pwabuilder.com/posts/building-pwas-with-web-components!/).
