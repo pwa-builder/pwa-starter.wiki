@@ -1,4 +1,4 @@
-Prefer a video to reading? Check out our video tutorial [here](https://youtu.be/QQtukwF6BOc).
+Prefer a video to reading? Check out our video tutorial [here](https://youtu.be/XOBxYADHerA).
 
 # Getting Started
 
