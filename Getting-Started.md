@@ -4,6 +4,30 @@ Prefer a video to reading? Check out our video tutorial [here](https://youtu.be/
 
 This is one of the areas web development really shines, setting up our development environment to build a PWA only requires a Web Browser and a Github Account! However, I will also show how you can get started with a local development environment too.
 
+## Getting started with a local dev environment
+
+You can also start building your app locally on your device instead of running your dev environment in Github Codespaces, although the setup is more involved and will take more time if you do not already have a web development setup on your device.
+
+First, you will need to install Git and a NodeJS environment on your device. Luckily, Windows makes it very easy to install and setup these tools [Set up NodeJS on native Windows | Microsoft Docs](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows).
+
+Once you have Git and Node installed, you are now ready to grab a copy of the starter! First, you will need a Github account as we did above, which you can create at [GitHub](https://github.com/) . Once you have a Github account you can then visit the code repository for the PWABuilder pwa-starter [here](https://github.com/pwa-builder/pwa-starter) .
+
+Now, instead of choosing the Codespaces option you can follow the direction on the local option:
+
+![A screenshot that shows the Local button on the pwa-starter Github repo](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/local-button.png)
+
+You should then tap the copy button:
+
+![A screenshot that shows the copy button on the pwa-starter Github repo](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/copy-starter.png)
+
+After you have your URL copied, open your terminal (Windows Terminal comes by default in Windows 11, but Powershell or any other terminal on your operating system of choice will work) and type `git clone` followed by the URL you just copied. This will clone your copy of the pwa-starter to your device!
+
+![A screenshot that shows the git clone command](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/git-clone.png).
+
+You can then type `cd insert name of the directory created above` and then `npm install` to install our dependencies.
+
+At this point you should have your dependencies installed, which means we are ready to start our development server! To do this, type `npm run dev` in the terminal, this will start the dev server and open your app in your browser!
+
 ## Getting started in the cloud ☁️
 
 Ever built an app or even wrote code without installing ANTYHING? We are going to do just that today using [Github Codespaces](https://github.com/features/codespaces)! The first thing you will need is a Github account, which you can create at [GitHub](https://github.com/) . Once you have a Github account you can then visit the code repository for the PWABuilder pwa-starter, which is hosted on Github [here](https://github.com/pwa-builder/pwa-starter) . At this point, you should be looking at the code repo for the starter:
@@ -29,31 +53,3 @@ Once it is done generating you should see VSCode running right in your browser o
 You can now [open the terminal in VSCode](https://code.visualstudio.com/docs/editor/integrated-terminal#:~:text=In%20Visual%20Studio%20Code%2C%20you%20can%20open%20an,the%20Ctrl%2B%60%20keyboard%20shortcut%20with%20the%20backtick%20character.) and type `npm install` to install our dependencies.
 
 At this point you should have your dependencies installed, which means we are ready to start our development server! To do this, type `npm run dev` in the terminal, this will start the dev server and open your app in your browser!
-
-You can now start coding your application just like you would with an app generated using create-react-app or the Angular CLI! For more information, check out our post [here](https://blog.pwabuilder.com/posts/building-pwas-with-web-components!/).
-
-## Getting started with a local dev environment
-
-You can also start building your app locally on your device instead of running your dev environment in Github Codespaces, although the setup is more involved and will take more time if you do not already have a web development setup on your device.
-
-First, you will need to install Git and a NodeJS environment on your device. Luckily, Windows makes it very easy to install and setup these tools [Set up NodeJS on native Windows | Microsoft Docs](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows).
-
-Once you have Git and Node installed, you are now ready to grab a copy of the starter! First, you will need a Github account as we did above, which you can create at [GitHub](https://github.com/) . Once you have a Github account you can then visit the code repository for the PWABuilder pwa-starter [here](https://github.com/pwa-builder/pwa-starter) .
-
-Now, instead of choosing the Codespaces option you can follow the direction on the local option:
-
-![A screenshot that shows the Local button on the pwa-starter Github repo](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/local-button.png)
-
-You should then tap the copy button:
-
-![A screenshot that shows the copy button on the pwa-starter Github repo](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/copy-starter.png)
-
-After you have your URL copied, open your terminal (Windows Terminal comes by default in Windows 11, but Powershell or any other terminal on your operating system of choice will work) and type `git clone` followed by the URL you just copied. This will clone your copy of the pwa-starter to your device!
-
-![A screenshot that shows the git clone command](https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/git-clone.png).
-
-You can then type `cd insert name of the directory created above` and then `npm install` to install our dependencies.
-
-At this point you should have your dependencies installed, which means we are ready to start our development server! To do this, type `npm run dev` in the terminal, this will start the dev server and open your app in your browser!
-
-You can now start coding your application just like you would with an app generated using create-react-app or the Angular CLI! For more information, check out our post [here](https://blog.pwabuilder.com/posts/building-pwas-with-web-components!/).
