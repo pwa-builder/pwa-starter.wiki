@@ -1,6 +1,7 @@
 # Welcome to the PWABuilder pwa-starter wiki!
 
 - [Get Started](https://github.com/pwa-builder/pwa-starter/wiki/Getting-Started/)
+- [Developing your PWA](https://github.com/pwa-builder/pwa-starter/wiki/Development-Workflows/)
 - [Recommended Developer tools](https://github.com/pwa-builder/pwa-starter/wiki/Recommended-Dev-Environment/)
 - [Deploying with Azure Static Web Apps](https://github.com/pwa-builder/pwa-starter/wiki/static-web-apps/)
 - [Packaging for app stores with PWABuilder](https://github.com/pwa-builder/pwa-starter/wiki/packaging/)
