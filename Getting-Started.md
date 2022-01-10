@@ -28,6 +28,10 @@ You can then type `cd insert name of the directory created above` and then `npm 
 
 At this point you should have your dependencies installed, which means we are ready to start our development server! To do this, type `npm run dev` in the terminal, this will start the dev server and open your app in your browser!
 
+If you want to run in https rather than http, there are a few more steps. First you'll need to [generate a local cert for your internal network using mkcert](https://github.com/FiloSottile/mkcert#installation).
+
+The developer web server bundled with our front end is Modern Web, which takes a configuration file called `web-dev-server.config.mjs`. We ship the file with the name `web-dev-server.config.mjs.https` so Modern Web doesn't try to use https by default; so next rename the file to `web-dev-server.config.mjs`. Edit this file with your values and then type `npm run dev`. Some mobile browsers will still complain a little, but just go to advanced and say you want to continue anyway.
+
 ## Getting started in the cloud ☁️
 
 Ever built an app or even wrote code without installing ANTYHING? We are going to do just that today using [Github Codespaces](https://github.com/features/codespaces)! The first thing you will need is a Github account, which you can create at [GitHub](https://github.com/) . Once you have a Github account you can then visit the code repository for the PWABuilder pwa-starter, which is hosted on Github [here](https://github.com/pwa-builder/pwa-starter) . At this point, you should be looking at the code repo for the starter:
