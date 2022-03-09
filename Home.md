@@ -1,4 +1,4 @@
-# Welcome to the PWABuilder pwa-starter wiki!
+# Welcome to the PWABuilder pwa-starter Documentation!
 
 - [Get Started](https://github.com/pwa-builder/pwa-starter/wiki/Getting-Started/)
 - [Developing your PWA](https://github.com/pwa-builder/pwa-starter/wiki/Development-Workflows/)
