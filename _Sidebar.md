@@ -1,4 +1,4 @@
-**PWA Starter Documentation**
+## PWA Starter Documentation
 
 **[[Home]]**
 
