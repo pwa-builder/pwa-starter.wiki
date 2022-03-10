@@ -1,5 +1,3 @@
-# Deploying to the Web with Azure Static Web Apps
-
 Because PWAs are web based applications, we need to publish our PWA to the web! Azure Static Web Apps is a service that makes this very easy and ties in with VSCode! First, follow the directions [here](https://docs.microsoft.com/en-us/azure/static-web-apps/getting-started?tabs=vanilla-javascript#create-a-static-web-app) to start creating your static web app, using custom as the build setup option as that tutorial shows. For the app location prompt, enter `/` . 
 
 <br />
