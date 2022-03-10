@@ -1,5 +1,3 @@
-# Welcome to the PWABuilder pwa-starter Documentation!
-
 [![Build a PWA with the pwa-starter youtube video](http://img.youtube.com/vi/u3pWKpmic_k/0.jpg)](http://www.youtube.com/watch?v=u3pWKpmic_k "Build a PWA with the pwa-starter!")
 
 The PWABuilder pwa-starter is our opinionated, best practices, production tested starter that we use to build all our PWAs, including [PWABuilder itself](https://blog.pwabuilder.com/posts/introducing-the-brand-new-pwa-builder/). The pwa-starter is a starter codebase, just like create-react-app or the Angular CLI can generate, that uses the PWABuilder team&#39;s preferred front-end tech stack:
@@ -11,3 +9,35 @@ The PWABuilder pwa-starter is our opinionated, best practices, production tested
 - [**TypeScript**](https://www.typescriptlang.org/): TypeScript gives us features such as auto complete in our editors that helps make the development process easier, along with being perfect for working in a team because you can provide types for your APIs, making your code almost self-documenting.
 
 This documentation contains all the info you need for working with the starter, and can be navigated using the table of contents to the right :arrow_right::arrow_right::arrow_right:
+
+## First Steps with the pwa-starter
+
+First, we will need a Github account, which we can create at [GitHub](https://github.com/). Once we have a Github account we can then generate a new app.
+
+Choose the local option:
+
+<br />
+<br />
+<img src="https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/local-button.png" alt="A screenshot that shows the Local button on the pwa-starter Github repo" width=500 />
+<br />
+<br />
+
+and then click the copy button:
+
+<br />
+<br />
+<img src="https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/copy-starter.png" alt="A screenshot that shows the copy button on the pwa-starter Github repo" width=500 />
+<br />
+<br />
+
+After we have our URL copied, open a terminal (Windows Terminal comes by default in Windows 11, but Powershell or any other terminal on your operating system of choice will work) and type `git clone` followed by the URL we just copied. This will clone a copy of the pwa-starter to our device!
+
+<br />
+<br />
+<img src="https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/git-clone.png" alt="A screenshot that shows the git clone command" />
+<br />
+<br />
+
+We can then type `cd insert name of the directory created above` and then `npm install` to install our dependencies. We are now ready to start building!
+
+Check [Getting Started](https://github.com/pwa-builder/pwa-starter/wiki/Getting-Started) to learn more about developing your new app!
