@@ -42,4 +42,4 @@ After we have our URL copied, open a terminal (Windows Terminal comes by default
 
 We can then type `cd insert name of the directory created above` and then `npm install` to install our dependencies. We are now ready to start building!
 
-Check [Getting Started](https://github.com/pwa-builder/pwa-starter/wiki/Getting-Started) to learn more about developing your new app!
+Check [Getting Started](https://github.com/pwa-builder/pwa-starter/wiki/Getting-Started#developing-our-pwa) to learn more about developing your new app!
