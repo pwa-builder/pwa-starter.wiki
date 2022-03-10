@@ -6,7 +6,7 @@ By default you will get:
 - [HMR](https://vitejs.dev/guide/features.html#hot-module-replacement): Your app will automatically reload quickly right after we save new changes to our code
 - [TypeScript support](https://vitejs.dev/guide/features.html#typescript)
 - [Handles NPM dependencies](https://vitejs.dev/guide/features.html#npm-dependency-resolving-and-pre-bundling)
-- [CSS Modules]https://vitejs.dev/guide/features.html#css-modules
+- [CSS Modules](https://vitejs.dev/guide/features.html#css-modules)
 - [Web Workers](https://vitejs.dev/guide/features.html#web-workers)
 
 and more!
