@@ -1,3 +1,3 @@
-# Publishing to our PWA to the Microsoft Store and Google Play
+# Publishing to the app stores
 
-Now that your app is live, if you would like to also publish it to the Microsoft Store or Google Play Store you can using PWABuilder! For the Microsoft Store, you can follow our directions [here](https://blog.pwabuilder.com/posts/bringing-chromium-edge-pwas-to-the-microsoft-store/) which will guide you through the process of using [https://www.pwabuilder.com](https://www.pwabuilder.com/) to package your PWA. We also offer the same tutorial for the Google Play Store [here](https://blog.pwabuilder.com/docs/generating-your-android-package/). Finally, for both stores, the PWABuilder team offers extra documentation: [Microsoft Store](https://blog.pwabuilder.com/docs/windows-store-documentation/) , [Google Play](https://blog.pwabuilder.com/docs/android-documentation/).
+Now that your app is live, if you would like to also publish it to the Microsoft Store, Google Play Store or the Apple App Store, we can use PWABuilder! Check our [docs here](https://blog.pwabuilder.com/docs) to get started.
