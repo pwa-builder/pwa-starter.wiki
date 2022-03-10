@@ -8,6 +8,8 @@
 - [Sample Apps](https://github.com/pwa-builder/pwa-starter/wiki/sample-apps)
 - [Resources](https://github.com/pwa-builder/pwa-starter/wiki/resources/)
 
+[![Build a PWA with the pwa-starter youtube video](http://img.youtube.com/vi/u3pWKpmic_k/0.jpg)](http://www.youtube.com/watch?v=u3pWKpmic_k "Build a PWA with the pwa-starter!")
+
 The PWABuilder pwa-starter is our opinionated, best practices, production tested starter that we use to build all our PWAs, including [PWABuilder itself](https://blog.pwabuilder.com/posts/introducing-the-brand-new-pwa-builder/). The pwa-starter is a starter codebase, just like create-react-app or the Angular CLI can generate, that uses the PWABuilder team&#39;s preferred front-end tech stack:
 
 - [**lit**](https://lit.dev/): Our framework of choice. Lit gives us a way to write code that feels remarkably familiar to popular frameworks like React but that compiles down to browser native Web Components with a tiny runtime that provides things such as performant asynchronous rendering. Put plainly, Lit provides that great developer experience that we may be used too but without any sacrifice in either load-time performance or runtime performance.
