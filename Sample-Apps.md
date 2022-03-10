@@ -1,7 +1,3 @@
-## Sample PWAs built with the starter!
-
-Built a cool demo and would like to see it here? Feel free to open an issue and let us know if you have built an app with the starter! 
-
 - SimpleEdit: Simple Image editing and collage making app!
    - Github: https://github.com/jgw96/simple-edit-2
    - Web: https://gray-pond-01ccec410.azurestaticapps.net/
