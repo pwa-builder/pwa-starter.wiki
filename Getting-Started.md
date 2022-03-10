@@ -4,7 +4,7 @@ Prefer a video to reading? Check out our video tutorial [here](https://youtu.be/
 First, we will need to install Git and a NodeJS environment on our device. For Windows, we can follow these docs: [Set up NodeJS on native Windows | Microsoft Docs](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows).
 
 ## Create our new app
-Once we have Git and Node installed, we are now ready to grab a copy of the starter! First, we will need a Github account as we did above, which we can create at [GitHub](https://github.com/). Once we have a Github account we can then visit the code repository for the PWABuilder pwa-starter [here](https://github.com/pwa-builder/pwa-starter).
+Once we have Git and Node installed, we are now ready to grab a copy of the starter! First, we will need a Github account, which we can create at [GitHub](https://github.com/). Once we have a Github account we can then visit the code repository for the PWABuilder pwa-starter [here](https://github.com/pwa-builder/pwa-starter).
 
 Now, choose the local option:
 
