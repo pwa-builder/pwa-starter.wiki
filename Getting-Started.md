@@ -10,7 +10,7 @@ Now, choose the local option:
 
 <br />
 <br />
-<img src="assets/readme/local-button.png" alt="A screenshot that shows the Local button on the pwa-starter Github repo" width=500 />
+<img src="/assets/readme/local-button.png" alt="A screenshot that shows the Local button on the pwa-starter Github repo" width=500 />
 <br />
 <br />
 
@@ -18,7 +18,7 @@ and then click the copy button:
 
 <br />
 <br />
-<img src="assets/readme/copy-button.png" alt="A screenshot that shows the copy button on the pwa-starter Github repo" width=500 />
+<img src="/assets/readme/copy-button.png" alt="A screenshot that shows the copy button on the pwa-starter Github repo" width=500 />
 <br />
 <br />
 
