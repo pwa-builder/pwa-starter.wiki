@@ -35,8 +35,7 @@ Run `npm install` and then run `npm run dev`, the starter should open in your de
 ### App-First workflow
 Our app-first development workflow enables you to build your PWA while its running in its own app window, just like if a user has installed that app to their Windows device.
 
-- With your app open in VSCode, run `npm run dev` as we did above.
-- This will run the development build and will open your PWA in the browser.
+- Open your app in VSCode if it's not already open.
 - Now, click F5 or `Run` and `Start debugging` at the top of VSCode.
 - Your PWA will now be running in its own PWA window and you can debug your app directly in VSCode.
 - You can then start developing how your normally would, live reloads will simply reload the app in its own window.
