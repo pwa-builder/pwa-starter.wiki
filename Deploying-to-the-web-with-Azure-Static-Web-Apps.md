@@ -2,7 +2,7 @@ Because PWAs are web based applications, we need to publish our PWA to the web! 
 
 <br />
 <br />
-<img src="https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/static-web-app-slash.png" alt="A screenshot of the input for entering the location of your app code in the Azure Static Web Apps VSCode extension" width=500 />
+<img src="https://github.com/pwa-builder/pwa-starter/blob/main/public/assets/readme/static-web-app-slash.png" alt="A screenshot of the input for entering the location of your app code in the Azure Static Web Apps VSCode extension" width=500 />
 <br />
 <br />
 
@@ -10,7 +10,7 @@ Our setup does production builds in the `dist` directory, so we will enter that 
 
 <br />
 <br />
-<img src="https://github.com/pwa-builder/pwa-starter/blob/main/assets/readme/build-output.png" alt="A screenshot of the input for entering the build output location of our app code  in the Azure Static Web Apps VSCode extension" width=500 />
+<img src="https://github.com/pwa-builder/pwa-starter/blob/main/public/assets/readme/build-output.png" alt="A screenshot of the input for entering the build output location of our app code  in the Azure Static Web Apps VSCode extension" width=500 />
 <br />
 <br />
 
