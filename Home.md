@@ -1,5 +1,4 @@
-# Note
-Our new documentation can be found [here](https://docs.pwabuilder.com/#/starter/quick-start)
+Complete documentation for the PWA Starter can be found [here.](https://docs.pwabuilder.com/#/starter/quick-start)
 
 [![Build a PWA with the pwa-starter youtube video](http://img.youtube.com/vi/u3pWKpmic_k/0.jpg)](http://www.youtube.com/watch?v=u3pWKpmic_k "Build a PWA with the pwa-starter!")
 
